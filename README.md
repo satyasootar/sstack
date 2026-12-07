@@ -32,6 +32,7 @@ Claude Code plugin (auto-updates):
 | Skill | What it does |
 |---|---|
 | [grill-me](skills/grill-me/SKILL.md) | Interviews you to sharpen a plan before coding |
+| [own-words](skills/own-words/SKILL.md) | Explains your instructions back in plain words and waits for your OK before implementing |
 | [commit](skills/commit/SKILL.md) | Writes a conventional commit for staged changes |
 | [security-review](skills/security-review/SKILL.md) | Maps the codebase, then audits packages (CVEs + reachability), secrets, code, and config/CI; verifies each finding before reporting. Read-only |
 | [write-tests](skills/write-tests/SKILL.md) | Works out what you just built from git + the conversation, then writes and runs tests in your repo's own framework and style |
