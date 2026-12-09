@@ -94,6 +94,12 @@ Show the plan, then ask via `AskUserQuestion`: "Go ahead with this plan?" with o
 
 ## 7. Implement
 
+Before the first edit, get on the right branch. Never work directly on a protected branch (`main`, `dev`, `development`, `develop`, `dev_merge_all`, `release/*`, `staging*`):
+
+- Bug or feature: update the repo's dev branch (`dev`, `development` or `develop`, whichever exists) with `git pull`, then `git checkout -b bugfix/<KEY>-short-description` (or `feature/<KEY>-...`).
+- Urgent production fix: branch `hotfix/<KEY>-short-description` from the affected `release/*` or `staging` branch, not dev. Remind the user it needs a second PR back into dev.
+- Already on a branch named for this ticket: stay on it. If the working tree has unrelated uncommitted changes, stop and ask before switching.
+
 Change exactly what the approved plan says, nothing more:
 
 - **Minimal:** the fewest lines that fix the root cause. Fix it once, in the shared place all callers go through, not with a patch in each caller.
