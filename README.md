@@ -40,6 +40,7 @@ Claude Code plugin (auto-updates):
 | [jira-explain](skills/jira-explain/SKILL.md) | `/jira-explain <KEY>` — reads the ticket, comments, screenshots and linked tickets, then explains the issue in plain words. No fixing. Needs Atlassian MCP |
 | [jira-solve](skills/jira-solve/SKILL.md) | `/jira-solve <KEY>` — reads the ticket and its screenshots, reproduces the issue, writes a plain-language plan (with a diagram when needed), then makes a minimal, comment-free fix on a `bugfix/`/`feature/`/`hotfix/` branch after you approve. Needs Atlassian MCP |
 | [jira-commit](skills/jira-commit/SKILL.md) | `/jira-commit <KEY>` — commits relevant changes as `KEY: summary` (never on a protected branch), drafts the PR description, never pushes. Needs Atlassian MCP |
+| [jira-pr](skills/jira-pr/SKILL.md) | `/jira-pr <KEY> [base]` — checks the branch (Jira ID, no local-only files, no secrets/PII, size) and writes the PR description in a fixed template from the ticket and diff. Never pushes or opens the PR. Needs Atlassian MCP |
 | [jira-log](skills/jira-log/SKILL.md) | `/jira-log <KEY>` — creates subtask(s), assigns you, sets points/versions/component, logs work, marks Done. Needs Atlassian MCP |
 
 ## Adding a skill
